@@ -1,0 +1,20 @@
+{
+	"name": "thinkrail-ext-bash-timeout",
+	"version": "0.1.0",
+	"description": "Stops a bash command after 120 seconds unless the call names its own timeout, in chats and in subagents.",
+	"type": "module",
+	"private": true,
+	"keywords": ["thinkrail-extension"],
+	"thinkrail": {
+		"api": "1.1",
+		"server": "./server/index.ts",
+		"title": "Bash timeout"
+	},
+	"devDependencies": {
+		"@thinkrail/extension-sdk": "~1.1.0"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"typebox": "*"
+	}
+}
